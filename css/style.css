@@ -819,9 +819,9 @@ section { padding: 120px 0; }
 .process-track { background: var(--paper-dim); overflow: hidden; }
 .track { position: relative; width: 100%; margin-top: 10px; }
 .track-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.track .edge { fill: none; stroke: #f4efe6; stroke-width: 44; stroke-linecap: round; stroke-linejoin: round; }
-.track .asphalt { fill: none; stroke: #141217; stroke-width: 38; stroke-linecap: round; stroke-linejoin: round; }
-.track .centre { fill: none; stroke: rgba(244, 239, 230, 0.35); stroke-width: 2; stroke-dasharray: 12 12; }
+.track .edge { fill: none; stroke: #111014; stroke-width: 44; stroke-linecap: round; stroke-linejoin: round; }
+.track .asphalt { fill: none; stroke: #f4efe6; stroke-width: 38; stroke-linecap: round; stroke-linejoin: round; }
+.track .centre { fill: none; stroke: #111014; stroke-width: 2; stroke-dasharray: 12 12; }
 .track .kerb-w { fill: none; stroke: #f4efe6; stroke-width: 54; stroke-linecap: butt; }
 .track .kerb-r { fill: none; stroke: var(--pink); stroke-width: 54; stroke-dasharray: 9 9; stroke-linecap: butt; }
 .track .marker { fill: #2a2730; stroke: rgba(244, 239, 230, 0.6); stroke-width: 3; transition: fill 0.3s, stroke 0.3s; }
@@ -837,7 +837,7 @@ section { padding: 120px 0; }
 .track .halo { fill: none; stroke: var(--yellow); stroke-width: 1.6; }
 .track .car-num { fill: #fff; font: 700 7px var(--font-display); text-anchor: middle; }
 .track .car { filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.45)); }
-.track .speed line { stroke: rgba(244, 239, 230, 0.7); stroke-width: 2; stroke-linecap: round; }
+.track .speed line { stroke: rgba(17, 16, 20, 0.6); stroke-width: 2; stroke-linecap: round; }
 
 .track-steps { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; pointer-events: none; }
 .track-steps li { position: absolute; width: 190px; transform: translate(-50%, 0); opacity: 0.45; transition: opacity 0.4s, transform 0.4s; }
