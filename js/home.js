@@ -36,4 +36,21 @@ document.addEventListener("DOMContentLoaded", () => {
     { threshold: 0.1 }
   );
   grid.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+  // Contact heading: the last line keeps changing
+  const swap = document.getElementById("swap-word");
+  const lines = ["earn its place.", "feel human.", "actually work.", "stick around.", "make sense."];
+  if (swap && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let s = 0;
+    setInterval(() => {
+      swap.classList.add("out");
+      setTimeout(() => {
+        s = (s + 1) % lines.length;
+        swap.textContent = lines[s];
+        swap.classList.remove("out");
+        swap.classList.add("in-word");
+        setTimeout(() => swap.classList.remove("in-word"), 400);
+      }, 300);
+    }, 2600);
+  }
 });
