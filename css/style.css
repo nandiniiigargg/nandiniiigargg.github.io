@@ -814,3 +814,45 @@ section { padding: 120px 0; }
 .swap-flag { display: inline-block; vertical-align: top; margin: 0.2em 0 0 14px; font-family: ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em; text-shadow: none; background: var(--mint); color: #1f1d24; padding: 4px 10px; border-radius: 6px; font-weight: 600; }
 @media (max-width: 760px) { .swap-flag { display: none; } }
 @media (prefers-reduced-motion: reduce) { .swap-word.out, .swap-word.in-word { animation: none; } }
+
+/* ---------- Process racetrack ---------- */
+.process-track { background: var(--paper-dim); overflow: hidden; }
+.track { position: relative; width: 100%; margin-top: 10px; }
+.track-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.track .edge { fill: none; stroke: #f4efe6; stroke-width: 44; stroke-linecap: round; stroke-linejoin: round; }
+.track .asphalt { fill: none; stroke: #141217; stroke-width: 38; stroke-linecap: round; stroke-linejoin: round; }
+.track .centre { fill: none; stroke: rgba(244, 239, 230, 0.35); stroke-width: 2; stroke-dasharray: 12 12; }
+.track .kerb-w { fill: none; stroke: #f4efe6; stroke-width: 54; stroke-linecap: butt; }
+.track .kerb-r { fill: none; stroke: var(--pink); stroke-width: 54; stroke-dasharray: 9 9; stroke-linecap: butt; }
+.track .marker { fill: #2a2730; stroke: rgba(244, 239, 230, 0.6); stroke-width: 3; transition: fill 0.3s, stroke 0.3s; }
+.track .marker.passed { fill: var(--yellow); stroke: #141217; }
+.track .gantry { fill: #141217; stroke: rgba(255,255,255,0.15); }
+.track .light { fill: #3a2a30; transition: fill 0.15s; }
+.track .light.on { fill: #ff2b2b; filter: drop-shadow(0 0 5px #ff2b2b); }
+.track .tyre { fill: #0d0c0f; }
+.track .wing { fill: var(--yellow); }
+.track .pod { fill: #c91a4e; }
+.track .chassis { fill: var(--pink); }
+.track .cockpit { fill: #141217; }
+.track .halo { fill: none; stroke: var(--yellow); stroke-width: 1.6; }
+.track .car-num { fill: #fff; font: 700 7px var(--font-display); text-anchor: middle; }
+.track .car { filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.45)); }
+.track .speed line { stroke: rgba(244, 239, 230, 0.7); stroke-width: 2; stroke-linecap: round; }
+
+.track-steps { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; pointer-events: none; }
+.track-steps li { position: absolute; width: 190px; transform: translate(-50%, 0); opacity: 0.45; transition: opacity 0.4s, transform 0.4s; }
+.track-steps li.above { transform: translate(-50%, -100%); }
+.track-steps li.passed { opacity: 1; }
+.track-steps .t-num { display: inline-block; font-family: var(--font-display); font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 100px; background: rgba(244,239,230,0.1); color: var(--ink); margin-bottom: 6px; transition: background 0.3s, color 0.3s; }
+.track-steps li.passed .t-num { background: var(--yellow); color: #1f1d24; }
+.track-steps .t-finish .t-num { background: none; padding: 0; font-size: 18px; }
+.track-steps b { display: block; font-family: var(--font-display); font-size: 18px; line-height: 1.15; margin-bottom: 4px; color: var(--ink); }
+.track-steps .t-finish b { color: var(--mint); }
+.track-steps .t-txt { display: block; font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+.track-steps .t-finish { width: 170px; }
+
+.track.tall .track-steps li { transform: translate(0, -50%); width: auto; right: 0; }
+@media (max-width: 1000px) and (min-width: 761px) {
+  .track-steps li { width: 150px; }
+  .track-steps .t-txt { font-size: 12px; }
+}
