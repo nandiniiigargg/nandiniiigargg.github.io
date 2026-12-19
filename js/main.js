@@ -31,16 +31,48 @@ document.addEventListener("DOMContentLoaded", () => {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          io.unobserve(entry.target);
+          const el = entry.target;
+          el.classList.add("in");
+          io.unobserve(el);
+          if (el.style.transitionDelay) setTimeout(() => (el.style.transitionDelay = ""), 1500);
         }
       });
     },
     { threshold: 0.12 }
   );
   window.observeReveal = (root) =>
-    (root || document).querySelectorAll(".reveal:not(.in)").forEach((el) => io.observe(el));
+    (root || document).querySelectorAll(".reveal:not(.in)").forEach((el) => {
+      // stagger siblings in grids and lists so they arrive one after another
+      const parent = el.parentElement;
+      const sibs = parent ? [...parent.children].filter((c) => c.classList.contains("reveal")) : [];
+      if (sibs.length > 2) el.style.transitionDelay = `${(sibs.indexOf(el) % 6) * 90}ms`;
+      io.observe(el);
+    });
   window.observeReveal();
+
+  // Smooth, gliding wheel scroll (mouse and trackpad on desktop only)
+  if (!reduceMotion && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    let target = window.scrollY, current = window.scrollY, running = false;
+    const max = () => document.documentElement.scrollHeight - window.innerHeight;
+    const step = () => {
+      current += (target - current) * 0.1;
+      if (Math.abs(target - current) < 0.5) { current = target; running = false; }
+      window.scrollTo({ top: current, behavior: "instant" });
+      if (running) requestAnimationFrame(step);
+    };
+    window.addEventListener("wheel", (e) => {
+      if (e.ctrlKey || document.body.style.overflow === "hidden") return;
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+      if (e.target.closest && e.target.closest("iframe, .lightbox, .nav-links.open")) return;
+      e.preventDefault();
+      if (!running) { target = current = window.scrollY; }
+      const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * window.innerHeight : e.deltaY;
+      target = Math.max(0, Math.min(max(), target + d));
+      if (!running) { running = true; requestAnimationFrame(step); }
+    }, { passive: false });
+    // keyboard, scrollbar and link jumps take over cleanly
+    window.addEventListener("scroll", () => { if (!running) target = current = window.scrollY; }, { passive: true });
+  }
 
   // Custom cursor (mouse only)
   const cursor = document.querySelector(".cursor");

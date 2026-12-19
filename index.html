@@ -43,8 +43,9 @@
 <main id="top">
 
   <!-- HERO -->
-  <header class="hero">
-    <div class="hero-stage">
+  <header class="hero" id="hero">
+    <div class="hero-pin">
+    <div class="hero-stage" id="hero-stage">
       <h1 class="hero-name">
         <span class="hn hn-first">Nandini</span>
         <span class="hn hn-last">Garg</span>
@@ -52,6 +53,7 @@
 
       <div class="reel-card" id="reel-card">
         <div class="reel-inner">
+          <span class="reel-dots" aria-hidden="true"><i></i><i></i><i></i></span>
           <span class="reel-label">Design strategy, in motion</span>
           <div class="reel-words" id="reel-words" aria-live="off">Strategy</div>
           <button class="reel-play" data-video="videos/agoda-motion-graphics.mp4" aria-label="Play the Agoda motion film">
@@ -70,15 +72,27 @@
       </a>
 
       <p class="hero-sub">Design strategist from Mumbai, sitting at the intersection of design, business and innovation. I turn research and systems thinking into brand, service and experience work that people actually feel.</p>
+
+      <span class="hello-word hw-left" aria-hidden="true">Hello</span>
+      <span class="hello-word hw-right" aria-hidden="true">there!</span>
+    </div>
     </div>
   </header>
 
   <!-- TICKER -->
-  <div class="ticker" aria-hidden="true">
+  <div class="tickers" aria-hidden="true">
+  <div class="ticker ticker-b">
+    <div class="ticker-track">
+      <span>Positioning <i>&#9679;</i> Identity <i>&#9679;</i> Storytelling <i>&#9679;</i> Insights <i>&#9679;</i> Systems Thinking <i>&#9679;</i> Prototyping <i>&#9679;</i> Experience Design <i>&#9679;</i> </span>
+      <span>Positioning <i>&#9679;</i> Identity <i>&#9679;</i> Storytelling <i>&#9679;</i> Insights <i>&#9679;</i> Systems Thinking <i>&#9679;</i> Prototyping <i>&#9679;</i> Experience Design <i>&#9679;</i> </span>
+    </div>
+  </div>
+  <div class="ticker ticker-a">
     <div class="ticker-track">
       <span>Brand Strategy <i>&#10038;</i> Design Research <i>&#10038;</i> Strategic Design <i>&#10038;</i> Creative Direction <i>&#10038;</i> UI/UX Design <i>&#10038;</i> Service Design <i>&#10038;</i> </span>
       <span>Brand Strategy <i>&#10038;</i> Design Research <i>&#10038;</i> Strategic Design <i>&#10038;</i> Creative Direction <i>&#10038;</i> UI/UX Design <i>&#10038;</i> Service Design <i>&#10038;</i> </span>
     </div>
+  </div>
   </div>
 
   <!-- SERVICES -->
@@ -148,6 +162,7 @@
 
   <!-- ABOUT -->
   <section id="about" class="about">
+    <div class="about-pin">
     <div class="wrap about-grid">
       <div class="about-copy">
         <div class="kicker reveal">About me</div>
@@ -169,14 +184,28 @@
 
       <div class="photo-card reveal" id="photo-card">
         <div class="photo-grid">
-          <img src="images/headshot.jpg" alt="Portrait of Nandini Garg" />
+          <div class="head" id="head">
+            <div class="head-bottom"><img src="images/headshot.jpg" alt="Portrait of Nandini Garg" /></div>
+            <div class="head-brain" aria-label="Skills">
+              <span class="skill" style="--d:0;--x:-22;--y:-7;--r:-8deg;--c:var(--pink)">Brand Strategy</span>
+              <span class="skill" style="--d:1;--x:23;--y:-9;--r:7deg;--c:var(--yellow)">Design Research</span>
+              <span class="skill" style="--d:2;--x:30;--y:-18;--r:-5deg;--c:var(--mint)">Service Design</span>
+              <span class="skill" style="--d:3;--x:-29;--y:-17;--r:6deg;--c:var(--violet)">Systems Thinking</span>
+              <span class="skill" style="--d:4;--x:2;--y:-19;--r:-9deg;--c:var(--orange)">UI/UX</span>
+              <span class="skill" style="--d:5;--x:3;--y:-29;--r:4deg;--c:var(--blue)">Creative Direction</span>
+              <span class="skill" style="--d:6;--x:-31;--y:-27;--r:-6deg;--c:var(--yellow)">Storytelling</span>
+              <span class="skill" style="--d:7;--x:33;--y:-28;--r:10deg;--c:var(--pink)">Prototyping</span>
+            </div>
+            <div class="head-top" aria-hidden="true"><img src="images/headshot.jpg" alt="" /></div>
+          </div>
         </div>
         <span class="sticker s1">Brand</span>
         <span class="sticker s2">Research</span>
         <span class="sticker s3">Systems</span>
         <span class="sticker s4">&#10038;</span>
-        <span class="photo-tag"><i></i> Hey, that's me</span>
+        <span class="photo-tag"><i></i> <span id="photo-tag-text">Hey, that's me</span></span>
       </div>
+    </div>
     </div>
   </section>
 
