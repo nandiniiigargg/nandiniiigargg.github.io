@@ -1,56 +1,57 @@
+// Project detail pages: filled in from PROJECTS (projects-data.js).
 document.addEventListener("DOMContentLoaded", async () => {
   const slug = document.body.getAttribute("data-project");
   const project = PROJECTS[slug];
   if (!project) return;
 
+  const idx = PROJECT_ORDER.indexOf(slug);
+  const color = CARD_COLORS[idx % CARD_COLORS.length];
+  document.documentElement.style.setProperty("--c", color);
   document.title = project.name + ": Nandini Garg";
 
-  document.getElementById("p-eyebrow").textContent = project.category.replace(/&amp;/g, "&");
+  const decode = (s) => s.replace(/&amp;/g, "&");
+  document.getElementById("p-num").textContent = String(idx + 1).padStart(2, "0");
+  document.getElementById("p-cat").textContent = decode(project.category);
   document.getElementById("p-heading").textContent = project.name;
   document.getElementById("p-tagline").textContent = project.tagline;
   document.getElementById("p-description").innerHTML = project.description;
-  document.getElementById("p-role").innerHTML = "<strong>Role</strong>" + project.role;
+  document.getElementById("p-role").innerHTML = project.role;
 
   const tagsEl = document.getElementById("p-tags");
   project.tags.forEach((t) => {
     const span = document.createElement("span");
-    span.className = "tag";
     span.textContent = t;
     tagsEl.appendChild(span);
   });
 
+  const videoWrap = document.getElementById("p-video");
   if (project.video) {
-    const videoWrap = document.getElementById("p-video");
     videoWrap.innerHTML = `<video src="${project.video}" controls playsinline preload="metadata"></video>`;
     videoWrap.style.display = "block";
   } else if (project.driveVideo) {
-    const videoWrap = document.getElementById("p-video");
     videoWrap.innerHTML = `<div class="drive-video-frame"><iframe src="${project.driveVideo}" allow="autoplay" allowfullscreen></iframe></div>`;
     videoWrap.style.display = "block";
   }
 
   const linksEl = document.getElementById("p-links");
-  if (project.links && project.links.length) {
-    project.links.forEach((l) => {
-      const a = document.createElement("a");
-      a.href = l.url;
-      a.target = "_blank";
-      a.rel = "noopener";
-      a.className = "btn btn-outline";
-      a.innerHTML = `${l.label} <span>&#8599;</span>`;
-      linksEl.appendChild(a);
-    });
-  }
+  (project.links || []).forEach((l) => {
+    const a = document.createElement("a");
+    a.href = l.url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.className = "p-link";
+    a.innerHTML = `${l.label} <span>&#8599;</span>`;
+    linksEl.appendChild(a);
+  });
 
-  // prev/next
-  const idx = PROJECT_ORDER.indexOf(slug);
+  // Next project
   const nextSlug = PROJECT_ORDER[(idx + 1) % PROJECT_ORDER.length];
-  const nextProject = PROJECTS[nextSlug];
   const nextLink = document.getElementById("p-next");
   nextLink.href = `project-${nextSlug}.html`;
-  nextLink.querySelector(".next-name").textContent = nextProject.name;
+  nextLink.style.setProperty("--c", CARD_COLORS[(idx + 1) % CARD_COLORS.length]);
+  nextLink.querySelector(".next-name").textContent = PROJECTS[nextSlug].name;
 
-  // gallery
+  // Gallery
   try {
     const res = await fetch("images/manifest.json");
     const manifest = await res.json();
@@ -65,8 +66,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       gallery.appendChild(img);
     });
     document.getElementById("p-count").textContent = files.length;
-
-    // re-init lightbox for dynamically added images
     if (window.initLightbox) window.initLightbox();
   } catch (e) {
     console.error("Failed to load gallery", e);

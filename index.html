@@ -5,25 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Nandini Garg: Design Strategist &amp; Manager</title>
 <meta name="description" content="Portfolio of Nandini Garg, design strategist working across brand strategy, service design, and creative direction." />
+<meta name="theme-color" content="#121015" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css" />
 <link rel="icon" href="data:,">
 </head>
-<body>
+<body class="home">
+
+<!-- INTRO: greetings loader -->
+<div class="intro" aria-hidden="true">
+  <div class="intro-word" id="intro-word">Namaste</div>
+  <div class="intro-meta">
+    <span>Nandini Garg · Design Strategist</span>
+    <span>Mumbai, India</span>
+  </div>
+  <div class="intro-count" id="intro-count">01</div>
+</div>
+
+<div class="cursor" aria-hidden="true"></div>
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href="#top" class="brand">Nandini Garg</a>
+    <a href="#top" class="brand">Nandini<sup>&reg;</sup></a>
     <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#top" data-section="top">Home</a></li>
+      <li><a href="#work" data-section="work">Work</a></li>
+      <li><a href="#about" data-section="about">About me</a></li>
+      <li><a href="#experience" data-section="experience">Experience</a></li>
+      <li><a href="#contact" data-section="contact">Contact</a></li>
     </ul>
-    <a href="#contact" class="nav-cta">Let's talk</a>
-    <button class="nav-toggle" aria-label="Toggle menu">&#8226;&#8226;&#8226;</button>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span></button>
   </div>
 </nav>
 
@@ -31,95 +44,94 @@
 
   <!-- HERO -->
   <header class="hero">
-    <div class="wrap hero-inner">
-      <span class="eyebrow reveal in">Design Strategist &amp; Manager</span>
-      <div class="hero-headline">
-        <svg class="doodle doodle-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 4.6 1.9 7.5 4 9.6 2.1 2.1 5 3.4 9.6 4-4.6.6-7.5 1.9-9.6 4-2.1 2.1-3.4 5-4 9.6-.6-4.6-1.9-7.5-4-9.6-2.1-2.1-5-3.4-9.6-4 4.6-.6 7.5-1.9 9.6-4 2.1-2.1 3.4-5 4-9.6z"/></svg>
-        <h1 class="reveal in">Design that<br>earns its <span class="accent">place</span>.</h1>
-        <svg class="doodle doodle-bolt" viewBox="0 0 24 24" fill="currentColor"><path d="M13 0 3 14h7l-2 10 11-15h-8l2-9z"/></svg>
-      </div>
+    <div class="hero-stage">
+      <h1 class="hero-name">
+        <span class="hn hn-first">Nandini</span>
+        <span class="hn hn-last">Garg</span>
+      </h1>
 
-      <div class="hero-photo-wrap reveal in">
-        <div class="hero-photo">
-          <img src="images/headshot.jpg" alt="Portrait of Nandini Garg" />
+      <div class="reel-card" id="reel-card">
+        <div class="reel-inner">
+          <span class="reel-label">Design strategy, in motion</span>
+          <div class="reel-words" id="reel-words" aria-live="off">Strategy</div>
+          <button class="reel-play" data-video="videos/agoda-motion-graphics.mp4" aria-label="Play the Agoda motion film">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <span class="reel-caption">Play: Agoda motion film</span>
         </div>
       </div>
 
-      <p class="hero-sub reveal in">Hey, I'm Nandini, a design strategist who enjoys sitting at the intersection of design, business, and innovation. I turn research and systems thinking into brand, service, and experience work that people actually feel.</p>
+      <a href="#work" class="scroll-badge" aria-label="Scroll to work">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+          <text><textPath href="#circ" textLength="236" lengthAdjust="spacing">scroll to explore · scroll to explore ·</textPath></text>
+        </svg>
+        <span class="scroll-dot"></span>
+      </a>
 
-      <div class="hero-actions reveal in">
-        <a href="#work" class="btn btn-solid">View Selected Work</a>
-        <a href="#contact" class="btn btn-outline">Get in touch</a>
-      </div>
-
-      <div class="marquee">
-        <div class="marquee-track">
-          <span>Brand Strategy <i>&#10022;</i> Design Research <i>&#10022;</i> Strategic Design <i>&#10022;</i> Creative Direction <i>&#10022;</i> UI/UX Design <i>&#10022;</i></span>
-          <span>Brand Strategy <i>&#10022;</i> Design Research <i>&#10022;</i> Strategic Design <i>&#10022;</i> Creative Direction <i>&#10022;</i> UI/UX Design <i>&#10022;</i></span>
-        </div>
-      </div>
+      <p class="hero-sub">Design strategist from Mumbai, sitting at the intersection of design, business and innovation. I turn research and systems thinking into brand, service and experience work that people actually feel.</p>
     </div>
   </header>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="wrap">
-      <div class="about-grid">
-        <div class="about-copy reveal">
-          <p class="lede">I believe great design is more than aesthetics. It's about solving real problems with empathy and strategy.</p>
-          <p class="body-p">Through research, branding, systems thinking, and user-centered design, I enjoy transforming ideas into meaningful experiences that create lasting impact. Whether it's an experiential campaign, a public service redesign, or a piece of physical product strategy, I like starting from the same place: who is this actually for, and what are they struggling with?</p>
-          <p class="body-p">As I continue to grow as a designer, I'm driven by curiosity, collaboration, and the pursuit of work that is both purposeful and human.</p>
-          <a href="#work" class="link-arrow">See the work <span>&#8594;</span></a>
-        </div>
-        <div class="about-side reveal">
-          <div class="fact">
-            <b>Bachelor of Design in Strategic Design Management</b>
-            <span>ISDI, Atlas SkillTech University</span>
-          </div>
-          <div class="fact">
-            <b>Mumbai</b>
-            <span>Based in India, open to remote &amp; on-site collaboration</span>
-          </div>
-        </div>
-      </div>
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Brand Strategy <i>&#10038;</i> Design Research <i>&#10038;</i> Strategic Design <i>&#10038;</i> Creative Direction <i>&#10038;</i> UI/UX Design <i>&#10038;</i> Service Design <i>&#10038;</i> </span>
+      <span>Brand Strategy <i>&#10038;</i> Design Research <i>&#10038;</i> Strategic Design <i>&#10038;</i> Creative Direction <i>&#10038;</i> UI/UX Design <i>&#10038;</i> Service Design <i>&#10038;</i> </span>
     </div>
-  </section>
-
-  <!-- MISSION BAND -->
-  <section class="mission">
-    <div class="wrap">
-      <p class="reveal"><strong>From insight to impact.</strong> <span class="dim">Thoughtfully designing brands, experiences, and strategies that create meaningful connections and lasting value.</span></p>
-    </div>
-  </section>
+  </div>
 
   <!-- SERVICES -->
-  <section id="services-section">
+  <section id="services" class="services">
     <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Services</h2>
-        <p>Five ways I like to get involved, from early research to final execution.</p>
+      <div class="kicker reveal">What I do</div>
+      <div class="svc-list">
+        <div class="svc reveal" style="--c: var(--yellow)">
+          <h3>Brand Strategy</h3>
+          <div class="svc-body">
+            <p>Positioning, identity and storytelling that give a brand something real to stand on.</p>
+            <span class="svc-tags">Positioning · Identity · Storytelling</span>
+          </div>
+        </div>
+        <div class="svc reveal" style="--c: var(--pink)">
+          <h3>Design Research</h3>
+          <div class="svc-body">
+            <p>Talking to people, reading the market and finding the insight everything else hangs on.</p>
+            <span class="svc-tags">User Research · Market Research · Insights</span>
+          </div>
+        </div>
+        <div class="svc reveal" style="--c: var(--mint)">
+          <h3>Strategic Design</h3>
+          <div class="svc-body">
+            <p>Services and systems designed end to end, from the first touchpoint to the last.</p>
+            <span class="svc-tags">Service Design · Innovation · Systems Thinking</span>
+          </div>
+        </div>
+        <div class="svc reveal" style="--c: var(--violet)">
+          <h3>Creative Direction</h3>
+          <div class="svc-body">
+            <p>Concepts and experiences that turn a strategy into something people can walk through.</p>
+            <span class="svc-tags">Concept Development · Visual Thinking · Experience Design</span>
+          </div>
+        </div>
+        <div class="svc reveal" style="--c: var(--orange)">
+          <h3>UI/UX Design</h3>
+          <div class="svc-body">
+            <p>Flows and interfaces that make the hard part of a service feel easy.</p>
+            <span class="svc-tags">User Experience · Interface Design · Prototyping</span>
+          </div>
+        </div>
       </div>
-      <div class="services-list reveal">
-        <div class="service-row">
-          <h4>Brand Strategy</h4>
-          <div class="tags">Positioning <i>&#8226;</i> Identity <i>&#8226;</i> Storytelling</div>
-        </div>
-        <div class="service-row">
-          <h4>Design Research</h4>
-          <div class="tags">User Research <i>&#8226;</i> Market Research <i>&#8226;</i> Insights</div>
-        </div>
-        <div class="service-row">
-          <h4>Strategic Design</h4>
-          <div class="tags">Service Design <i>&#8226;</i> Innovation <i>&#8226;</i> Systems Thinking</div>
-        </div>
-        <div class="service-row">
-          <h4>Creative Direction</h4>
-          <div class="tags">Concept Development <i>&#8226;</i> Visual Thinking <i>&#8226;</i> Experience Design</div>
-        </div>
-        <div class="service-row">
-          <h4>UI/UX Design</h4>
-          <div class="tags">User Experience <i>&#8226;</i> Interface Design <i>&#8226;</i> Prototyping</div>
-        </div>
+    </div>
+  </section>
+
+  <!-- PLACES -->
+  <section class="places">
+    <div class="wrap"><div class="kicker reveal">Places I've worked with</div></div>
+    <div class="places-row" aria-label="Brands and teams I've worked with">
+      <div class="places-track">
+        <span>Cache</span><i>&#9679;</i><span>Bluethread Brands</span><i>&#9679;</i><span>Mr. Misu</span><i>&#9679;</i><span>Pantaloons</span><i>&#9679;</i><span>Scoop Gelateria</span><i>&#9679;</i><span>StuFit</span><i>&#9679;</i><span>ISDI Mumbai</span><i>&#9679;</i>
+        <span aria-hidden="true">Cache</span><i>&#9679;</i><span aria-hidden="true">Bluethread Brands</span><i>&#9679;</i><span aria-hidden="true">Mr. Misu</span><i>&#9679;</i><span aria-hidden="true">Pantaloons</span><i>&#9679;</i><span aria-hidden="true">Scoop Gelateria</span><i>&#9679;</i><span aria-hidden="true">StuFit</span><i>&#9679;</i><span aria-hidden="true">ISDI Mumbai</span><i>&#9679;</i>
       </div>
     </div>
   </section>
@@ -127,159 +139,191 @@
   <!-- WORK -->
   <section id="work" class="work">
     <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Selected Work</h2>
-        <p>Six projects spanning experiential campaigns, service design, game design, and social-impact strategy. Click a project to see everything: every deck, form, and file.</p>
+      <div class="kicker reveal">Selected work</div>
+      <h2 class="big-title t-pink reveal">Things I've made</h2>
+      <p class="section-sub reveal">Six projects across experiential campaigns, service design, game design and social-impact strategy. Open one to see every deck, form and file.</p>
+      <div class="stack" id="work-stack"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="kicker reveal">About me</div>
+        <h2 class="hi reveal">Hi, I'm Nandini.</h2>
+        <p class="about-lede reveal">A design strategist from Mumbai who believes great design is more than aesthetics. It's about solving real problems with empathy and strategy.</p>
+        <h3 class="about-h reveal">Starting with who it's for.</h3>
+        <p class="reveal">Through research, branding, systems thinking and user-centred design, I enjoy turning ideas into meaningful experiences that create lasting impact. Whether it's an experiential campaign, a public service redesign or a piece of physical product strategy, I start from the same place: who is this actually for, and what are they struggling with?</p>
+        <p class="reveal">As I keep growing as a designer, I'm driven by curiosity, collaboration, and work that is both purposeful and human.</p>
+        <div class="facts reveal">
+          <div class="fact"><b>B.Des, Strategic Design Management</b><span>ISDI, Atlas SkillTech University</span></div>
+          <div class="fact"><b>Mumbai, India</b><span>Open to remote &amp; on-site collaboration</span></div>
+        </div>
+        <a class="pill-btn reveal" href="https://linkedin.com/in/nandini-garg-9a07162a7" target="_blank" rel="noopener">
+          <span class="pill-ico">in</span>
+          <span><b>Find me on LinkedIn</b><small>The whole story, on one page</small></span>
+          <span class="pill-dot"></span>
+        </a>
       </div>
 
-      <div class="tile-grid" id="tile-grid"></div>
+      <div class="photo-card reveal" id="photo-card">
+        <div class="photo-grid">
+          <img src="images/headshot.jpg" alt="Portrait of Nandini Garg" />
+        </div>
+        <span class="sticker s1">Brand</span>
+        <span class="sticker s2">Research</span>
+        <span class="sticker s3">Systems</span>
+        <span class="sticker s4">&#10038;</span>
+        <span class="photo-tag"><i></i> Hey, that's me</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values">
+    <div class="wrap">
+      <div class="kicker reveal">Values</div>
+      <h2 class="big-title t-yellow reveal">The why behind the work</h2>
+      <p class="section-sub reveal">Empathy first. Strategy throughout. Work that earns its place.</p>
+      <div class="values-grid">
+        <div class="value reveal">
+          <span class="v-num" style="color:var(--yellow)">01</span>
+          <h4>Who is it actually for?</h4>
+          <p>Every project starts with people and what they're struggling with, before a single colour or layout gets picked.</p>
+        </div>
+        <div class="value reveal">
+          <span class="v-num" style="color:var(--pink)">02</span>
+          <h4>Strategy before style.</h4>
+          <p>Research and systems thinking set the direction, so the design has a reason to look the way it does.</p>
+        </div>
+        <div class="value reveal">
+          <span class="v-num" style="color:var(--violet)">03</span>
+          <h4>Purposeful and human.</h4>
+          <p>Brands, services and experiences should create real connections and lasting value, not just look good on a slide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="wrap">
+      <div class="kicker reveal">Process</div>
+      <h2 class="big-title t-light reveal">From insight to impact.</h2>
+      <div class="road reveal" id="road">
+        <svg viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true">
+          <path id="road-path" class="road-base" d="M10,200 C140,200 150,60 290,70 S430,220 560,190 S700,40 830,70 S960,150 990,120"/>
+          <path class="road-fill" d="M10,200 C140,200 150,60 290,70 S430,220 560,190 S700,40 830,70 S960,150 990,120"/>
+        </svg>
+        <span class="road-marker" id="road-marker"></span>
+        <div class="road-steps">
+          <div class="step" style="--x:3%;--y:72%"><b>Research</b><span>Talk to people, read the market, map the problem.</span></div>
+          <div class="step" style="--x:26%;--y:-2%"><b>Find the insight</b><span>The one truth everything else hangs on.</span></div>
+          <div class="step" style="--x:50%;--y:66%"><b>Strategise</b><span>Positioning, systems and the shape of the service.</span></div>
+          <div class="step" style="--x:74%;--y:-4%"><b>Design</b><span>Brand, space, flows and prototypes.</span></div>
+          <div class="step step-end" style="--x:88%;--y:56%"><b>Refine</b><span>Test, listen, and make it better.</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- EXPERIENCE -->
-  <section id="experience">
+  <section id="experience" class="experience">
     <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Experience</h2>
-        <p>A running list of roles alongside my design education, mostly brand, marketing and strategy.</p>
-      </div>
-      <div class="timeline reveal">
+      <div class="kicker reveal">Experience</div>
+      <h2 class="big-title t-mint reveal">Where I've been</h2>
+      <p class="section-sub reveal">A running list of roles alongside my design education, mostly brand, marketing and strategy.</p>
 
-        <div class="trow">
-          <div class="dates">Jun 2026–Present</div>
-          <div class="role">
-            <h4>Head of Marketing <span class="company">· Cache</span></h4>
-            <p>Leading strategic marketing and go-to-market direction, following on from an internal promotion.</p>
-          </div>
-          <div class="loc">Mumbai · Hybrid</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">May–Jul 2026</div>
-          <div class="role">
-            <h4>Social Media &amp; Content Junior <span class="company">· Bluethread Brands</span></h4>
-            <p>Instagram and social media marketing across the agency's brand portfolio.</p>
-          </div>
-          <div class="loc">Gurgaon · Remote</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">Apr–Jun 2026</div>
-          <div class="role">
-            <h4>Brand Strategist &amp; Marketing Intern <span class="company">· Cache</span></h4>
-            <p>Brand strategy and marketing groundwork ahead of moving into the Head of Marketing role.</p>
-          </div>
-          <div class="loc">Mumbai · Hybrid</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">Apr 2026</div>
-          <div class="role">
-            <h4>Volunteer, Sensorium 2026 (The Edit) <span class="company">· ISDI Mumbai</span></h4>
-            <p>End-to-end event setup for ISDI's graduate fashion exhibition: installations, guest and panel coordination, on-ground social content and music flow.</p>
-          </div>
-          <div class="loc">Mumbai · On-site</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">Jan–Apr 2026</div>
-          <div class="role">
-            <h4>Brand Strategist, Freelance <span class="company">· Mr. Misu</span></h4>
-            <p>Academic collaboration working directly with the founding team to refine brand positioning and the user acquisition flow.</p>
-          </div>
-          <div class="loc">Mumbai · On-site</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">Jun–Jul 2025</div>
-          <div class="role">
-            <h4>Marketing Intern <span class="company">· Pantaloons</span></h4>
-            <p>Studied consumer purchase behaviour and developed campaign strategy and content.</p>
-          </div>
-          <div class="loc">Mumbai · Hybrid</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">Mar–Jul 2025</div>
-          <div class="role">
-            <h4>Social Media Marketing <span class="company">· Scoop Gelateria</span></h4>
-            <p>Grew social presence 100%, tripled the follower base, and drove 8K+ views across produced reels.</p>
-          </div>
-          <div class="loc">Mumbai · On-site</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">Feb–Apr 2025</div>
-          <div class="role">
-            <h4>Creative &amp; Technical Team, ConServe '25 <span class="company">· ISDI Mumbai</span></h4>
-            <p>Developed the mood boards, colour palette and official logo for ISDI's Service Design Conference; ran social presence and registration-desk coordination.</p>
-          </div>
-          <div class="loc">Mumbai · On-site</div>
-        </div>
-
-        <div class="trow">
-          <div class="dates">May–Jul 2024</div>
-          <div class="role">
-            <h4>Design Strategist <span class="company">· StuFit</span></h4>
-            <p>Led a complete rebrand: collateral, an NFC campaign card, and go-forward brand strategy.</p>
-          </div>
-          <div class="loc">Lucknow · Hybrid</div>
-        </div>
-
+      <div class="xp">
+        <div class="xp-row reveal"><span class="xp-date">Jun 2026–Now</span><div><h4>Head of Marketing <em>Cache</em></h4><p>Leading strategic marketing and go-to-market direction, following on from an internal promotion.</p></div><span class="xp-loc">Mumbai · Hybrid</span></div>
+        <div class="xp-row reveal"><span class="xp-date">May–Jul 2026</span><div><h4>Social Media &amp; Content Junior <em>Bluethread Brands</em></h4><p>Instagram and social media marketing across the agency's brand portfolio.</p></div><span class="xp-loc">Gurgaon · Remote</span></div>
+        <div class="xp-row reveal"><span class="xp-date">Apr–Jun 2026</span><div><h4>Brand Strategist &amp; Marketing Intern <em>Cache</em></h4><p>Brand strategy and marketing groundwork ahead of moving into the Head of Marketing role.</p></div><span class="xp-loc">Mumbai · Hybrid</span></div>
+        <div class="xp-row reveal"><span class="xp-date">Apr 2026</span><div><h4>Volunteer, Sensorium 2026 (The Edit) <em>ISDI Mumbai</em></h4><p>End-to-end event setup for ISDI's graduate fashion exhibition: installations, guest and panel coordination, on-ground social content and music flow.</p></div><span class="xp-loc">Mumbai · On-site</span></div>
+        <div class="xp-row reveal"><span class="xp-date">Jan–Apr 2026</span><div><h4>Brand Strategist, Freelance <em>Mr. Misu</em></h4><p>Academic collaboration working directly with the founding team to refine brand positioning and the user acquisition flow.</p></div><span class="xp-loc">Mumbai · On-site</span></div>
+        <div class="xp-row reveal"><span class="xp-date">Jun–Jul 2025</span><div><h4>Marketing Intern <em>Pantaloons</em></h4><p>Studied consumer purchase behaviour and developed campaign strategy and content.</p></div><span class="xp-loc">Mumbai · Hybrid</span></div>
+        <div class="xp-row reveal"><span class="xp-date">Mar–Jul 2025</span><div><h4>Social Media Marketing <em>Scoop Gelateria</em></h4><p>Grew social presence 100%, tripled the follower base, and drove 8K+ views across produced reels.</p></div><span class="xp-loc">Mumbai · On-site</span></div>
+        <div class="xp-row reveal"><span class="xp-date">Feb–Apr 2025</span><div><h4>Creative &amp; Technical Team, ConServe '25 <em>ISDI Mumbai</em></h4><p>Developed the mood boards, colour palette and official logo for ISDI's Service Design Conference; ran social presence and registration-desk coordination.</p></div><span class="xp-loc">Mumbai · On-site</span></div>
+        <div class="xp-row reveal"><span class="xp-date">May–Jul 2024</span><div><h4>Design Strategist <em>StuFit</em></h4><p>Led a complete rebrand: collateral, an NFC campaign card, and go-forward brand strategy.</p></div><span class="xp-loc">Lucknow · Hybrid</span></div>
       </div>
 
-      <div class="stats reveal" style="margin-top:60px;">
-        <div class="stat-card"><b>6</b><span>Strategy &amp; design projects across campaigns, service &amp; game design</span></div>
-        <div class="stat-card"><b>9</b><span>Roles held across brand, marketing &amp; design strategy since 2024</span></div>
-        <div class="stat-card"><b>100%</b><span>Growth in social presence delivered for Scoop Gelateria</span></div>
+      <div class="stats">
+        <div class="stat reveal" style="--c:var(--yellow)"><b>6</b><span>Strategy &amp; design projects across campaigns, service &amp; game design</span></div>
+        <div class="stat reveal" style="--c:var(--pink)"><b>9</b><span>Roles across brand, marketing &amp; design strategy since 2024</span></div>
+        <div class="stat reveal" style="--c:var(--mint)"><b>100%</b><span>Growth in social presence delivered for Scoop Gelateria</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="wrap faq-grid">
+      <div>
+        <div class="kicker reveal">FAQ</div>
+        <h2 class="big-title t-pink reveal">Things you might be wondering</h2>
+        <p class="section-sub reveal">Quick answers, so you don't have to wait on an email.</p>
+      </div>
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>What kind of work do you do?</summary>
+          <p>Brand strategy, design research, strategic and service design, creative direction and UI/UX. Most of my projects mix a few of these, from research through to a finished prototype.</p>
+        </details>
+        <details class="reveal">
+          <summary>Are you open to collaborations?</summary>
+          <p>Yes. I'm based in Mumbai and open to both remote and on-site collaboration. The best way to start is an email with a few lines about the project.</p>
+        </details>
+        <details class="reveal">
+          <summary>How do you start a project?</summary>
+          <p>With people. Who is this actually for, and what are they struggling with? The research answers that, and the strategy and design build on it.</p>
+        </details>
+        <details class="reveal">
+          <summary>Where did you study?</summary>
+          <p>I'm doing a Bachelor of Design in Strategic Design Management at ISDI, Atlas SkillTech University, alongside working roles in brand, marketing and strategy.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I see the full project files?</summary>
+          <p>Every project page has the complete set of decks, forms and files, plus links to prototypes, flipbooks and videos where they exist.</p>
+        </details>
       </div>
     </div>
   </section>
 
 </main>
 
-<!-- FOOTER / CONTACT -->
-<footer id="contact" class="footer-band">
+<!-- CONTACT -->
+<footer id="contact" class="contact">
   <div class="wrap">
-    <span class="eyebrow reveal">Get in touch</span>
-    <h2 class="reveal">Have a project<br>in mind? Let's talk.</h2>
+    <div class="kicker reveal">Contact</div>
+    <h2 class="contact-title reveal">
+      Got an idea brewing?<br>
+      Let's make it<br>
+      <span class="swap-box"><span class="swap-word" id="swap-word">earn its place.</span><i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i></span>
+      <span class="swap-flag">Nandini</span>
+    </h2>
 
-    <div class="footer-grid">
-      <div class="footer-col reveal">
-        <span class="label">/ Quick links</span>
-        <div class="quick-links">
-          <a href="#top">Home</a>
-          <a href="#about">About</a>
-          <a href="#services-section">Services</a>
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-        </div>
-      </div>
-      <div class="footer-col footer-contact reveal">
-        <span class="label">/ Contact</span>
-        <a href="mailto:nandinii.garg18@gmail.com">nandinii.garg18@gmail.com</a>
-        <div class="footer-social">
-          <a href="https://linkedin.com/in/nandini-garg-9a07162a7" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
+    <div class="contact-row">
+      <a class="contact-mail" href="mailto:nandinii.garg18@gmail.com">nandinii.garg18@gmail.com <span>&#8599;</span></a>
+      <div class="contact-links">
+        <a href="https://linkedin.com/in/nandini-garg-9a07162a7" target="_blank" rel="noopener" class="dot-link" style="--c:var(--pink)">LinkedIn</a>
+        <a href="#work" class="dot-link" style="--c:var(--mint)">Work</a>
+        <a href="#top" class="dot-link" style="--c:var(--yellow)">Back to top</a>
       </div>
     </div>
 
-    <p class="footer-closing reveal">Designing Solutions.</p>
-
     <div class="copyline">
-      <span>&copy; <span id="year"></span> Nandini Garg. All rights reserved.</span>
-      <span>Designed &amp; built with care.</span>
+      <span>&copy; <span id="year"></span> Nandini Garg</span>
+      <span>Designed &amp; built with care, in Mumbai.</span>
     </div>
   </div>
 </footer>
 
-<div class="lightbox">
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer">
   <button class="lightbox-close" aria-label="Close">&times;</button>
-  <img src="" alt="" />
+  <div class="lightbox-media"></div>
 </div>
 
 <script src="js/projects-data.js"></script>
-<script src="js/home.js"></script>
 <script src="js/main.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

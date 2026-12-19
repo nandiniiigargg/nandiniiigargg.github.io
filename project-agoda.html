@@ -5,72 +5,77 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Project: Nandini Garg</title>
 <meta name="description" content="Project detail, Nandini Garg portfolio." />
+<meta name="theme-color" content="#121015" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css" />
 <link rel="icon" href="data:,">
 </head>
 <body data-project="agoda">
 
+<div class="cursor" aria-hidden="true"></div>
+
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html#top" class="brand">Nandini Garg</a>
+    <a href="index.html#top" class="brand">Nandini<sup>&reg;</sup></a>
     <ul class="nav-links">
-      <li><a href="index.html#about">About</a></li>
-      <li><a href="index.html#work">Work</a></li>
+      <li><a href="index.html#top">Home</a></li>
+      <li><a href="index.html#work" class="active">Work</a></li>
+      <li><a href="index.html#about">About me</a></li>
       <li><a href="index.html#experience">Experience</a></li>
       <li><a href="index.html#contact">Contact</a></li>
     </ul>
-    <a href="index.html#contact" class="nav-cta">Let's talk</a>
-    <button class="nav-toggle" aria-label="Toggle menu">&#8226;&#8226;&#8226;</button>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span></button>
   </div>
 </nav>
 
 <main>
-  <header class="project-hero">
+  <header class="p-hero">
     <div class="wrap">
-      <a href="index.html#work" class="back-link">&#8592; All Work</a>
-      <span class="eyebrow" id="p-eyebrow"></span>
-      <h1 id="p-heading"></h1>
-      <p class="project-tagline" id="p-tagline"></p>
-      <p class="project-desc" id="p-description"></p>
-      <div class="project-meta-row">
-        <div class="project-role" id="p-role"></div>
-        <div class="project-tags" id="p-tags"></div>
+      <a href="index.html#work" class="back-link">&#8592; All work</a>
+      <div class="p-meta-top"><span class="p-num" id="p-num"></span><span class="p-cat" id="p-cat"></span></div>
+      <h1 class="p-title" id="p-heading"></h1>
+      <p class="p-tagline" id="p-tagline"></p>
+      <div class="p-body">
+        <div class="p-desc" id="p-description"></div>
+        <aside class="p-side">
+          <h5>Role</h5>
+          <div class="p-role" id="p-role"></div>
+          <h5>Focus</h5>
+          <div class="p-tags" id="p-tags"></div>
+        </aside>
       </div>
-      <div class="project-links" id="p-links"></div>
+      <div class="p-links" id="p-links"></div>
     </div>
   </header>
 
-  <section class="gallery-section">
+  <section class="p-gallery-sec">
     <div class="wrap">
       <div class="video-wrap" id="p-video" style="display:none;"></div>
       <div class="gallery-head">
-        <h2>Full Project Files</h2>
-        <span><span id="p-count">0</span> images: every deck, form, and file, uncropped</span>
+        <h2>Full project files</h2>
+        <span><span id="p-count">0</span> images · every deck, form and file, uncropped</span>
       </div>
       <div class="gallery" id="p-gallery"></div>
     </div>
   </section>
 
-  <section class="project-next">
+  <section class="p-next">
     <div class="wrap">
-      <span class="eyebrow">Next Project</span>
-      <a href="#" id="p-next" class="next-project"><span class="next-name"></span> <span>&#8594;</span></a>
+      <a href="#" id="p-next" class="next-card">
+        <div><div class="kicker">Next project</div><div class="next-name"></div></div>
+        <span class="next-arrow">&#8594;</span>
+      </a>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap" style="text-align:center; padding: 20px 0 50px; color: var(--ink-soft); font-size: 13px;">
-    &copy; <span id="year"></span> Nandini Garg. Designed &amp; built with care.
-  </div>
-</footer>
+<footer class="p-footer">&copy; <span id="year"></span> Nandini Garg · Designed &amp; built with care</footer>
 
-<div class="lightbox">
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer">
   <button class="lightbox-close" aria-label="Close">&times;</button>
-  <img src="" alt="" />
+  <div class="lightbox-media"></div>
 </div>
 
 <script src="js/projects-data.js"></script>
