@@ -551,7 +551,7 @@ section { padding: 120px 0; }
 }
 
 /* live website embed */
-.site-embed { margin-bottom: 70px; }
+.site-embed, .pitch-embed { margin-bottom: 70px; }
 .site-embed-head { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:22px; }
 .site-embed-head h2 { font-family:'Space Grotesk',sans-serif; font-size:clamp(28px,4vw,44px); margin:6px 0 0; }
 .browser-frame { border-radius:16px; overflow:hidden; background:var(--card); border:1px solid var(--line); box-shadow:0 12px 40px rgba(0,0,0,.45); }

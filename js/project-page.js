@@ -29,6 +29,24 @@ document.addEventListener("DOMContentLoaded", async () => {
     videoWrap.style.display = "block";
   }
 
+  if (project.pitch) {
+    let src = project.pitch.split("#")[0];
+    if (/canva\.com/.test(src) && !/[?&]embed/.test(src)) src += (src.includes("?") ? "&" : "?") + "embed";
+    const pitch = document.createElement("div");
+    pitch.className = "pitch-embed";
+    pitch.innerHTML = `
+      <div class="site-embed-head">
+        <div>
+          <span class="eyebrow">Investor Pitch</span>
+          <h2>The pitch</h2>
+        </div>
+        <a class="btn btn-outline" href="${project.pitch}" target="_blank" rel="noopener">Open in Canva <span>&#8599;</span></a>
+      </div>
+      <div class="drive-video-frame"><iframe src="${src}" title="${project.name} investor pitch" loading="lazy" allowfullscreen allow="fullscreen"></iframe></div>`;
+    const videoWrap = document.getElementById("p-video");
+    videoWrap.parentNode.insertBefore(pitch, videoWrap);
+  }
+
   if (project.website) {
     const w = project.website;
     const sec = document.createElement("div");
@@ -89,6 +107,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       gallery.appendChild(img);
     });
     document.getElementById("p-count").textContent = files.length;
+    if (!files.length) document.querySelector(".gallery-head").style.display = "none";
 
     // re-init lightbox for dynamically added images
     if (window.initLightbox) window.initLightbox();
