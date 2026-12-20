@@ -1,6 +1,30 @@
 const PROJECTS = {
-  sevastall: {
+  gullyandco: {
     order: 1,
+    slug: "gullyandco",
+    category: "Strategic Design · Venture",
+    name: "Gully & Co.",
+    heading: "Strategic Design: Gully & Co.",
+    tagline: "Street food is everywhere. The system behind it isn't.",
+    description: "Independent street-food vendors cook food people love, but lack the infrastructure, visibility and support to grow, while customers want that same food in a clean, well-run place. <strong>Gully &amp; Co.</strong> connects the two through a B2B2C model: we lease underused property and curate independent vendors into a managed destination, <strong>Tadka Nagri</strong>, then take the same vendor network to offices, colleges and private events through <strong>Gully Catering</strong>. Vendors keep their recipes, names and pricing; we provide the space, hygiene standards, technology and customers. I took it from problem reframing, market sizing and competitor mapping through value-proposition canvases, personas and journey maps for five stakeholders, to the brand, a 50-risk register, a five-year financial model and a working web app, which was tested with 15 consumers and 12 vendors. The live prototype is embedded below.",
+    role: "Venture strategy, service &amp; business design, brand identity, web app prototype",
+    tags: ["Strategic Design", "Business Model", "Branding", "Web Prototype"],
+    cover: "images/gullyandco-cover.jpg",
+    accent: "#e0457b",
+    website: {
+      url: "https://gullyandco.github.io",
+      label: "gullyandco.github.io",
+      logins: [
+        { who: "Customer", detail: "priya@example.com / gully123" },
+        { who: "Vendor", detail: "98200 11111 / PIN 1234" }
+      ]
+    },
+    links: [
+      { label: "Visit the Website", url: "https://gullyandco.github.io" }
+    ]
+  },
+  sevastall: {
+    order: 2,
     slug: "sevastall",
     category: "Service Design",
     name: "Seva Stall",
@@ -20,7 +44,7 @@ const PROJECTS = {
     ]
   },
   vegasvendetta: {
-    order: 2,
+    order: 3,
     slug: "vegasvendetta",
     category: "Game Design · Team Project",
     name: "Vegas Vendetta",
@@ -37,7 +61,7 @@ const PROJECTS = {
     ]
   },
   ikea: {
-    order: 3,
+    order: 4,
     slug: "ikea",
     category: "Emerging Tech Tools",
     name: "IKEA",
@@ -54,7 +78,7 @@ const PROJECTS = {
     ]
   },
   agoda: {
-    order: 4,
+    order: 5,
     slug: "agoda",
     category: "Stall Design",
     name: "Agoda",
@@ -68,7 +92,7 @@ const PROJECTS = {
     video: "videos/agoda-motion-graphics.mp4"
   },
   enableindia: {
-    order: 5,
+    order: 6,
     slug: "enableindia",
     category: "Strategic Planning &amp; Problem Solving",
     name: "EnAble India",
@@ -86,7 +110,7 @@ const PROJECTS = {
     ]
   },
   asianpaints: {
-    order: 6,
+    order: 7,
     slug: "asianpaints",
     category: "Campaign Design",
     name: "Asian Paints",
@@ -101,4 +125,4 @@ const PROJECTS = {
   }
 };
 
-const PROJECT_ORDER = ["sevastall", "vegasvendetta", "ikea", "agoda", "enableindia", "asianpaints"];
+const PROJECT_ORDER = ["gullyandco", "sevastall", "vegasvendetta", "ikea", "agoda", "enableindia", "asianpaints"];

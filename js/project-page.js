@@ -29,6 +29,30 @@ document.addEventListener("DOMContentLoaded", async () => {
     videoWrap.style.display = "block";
   }
 
+  if (project.website) {
+    const w = project.website;
+    const sec = document.createElement("div");
+    sec.className = "site-embed";
+    const logins = (w.logins || [])
+      .map((l) => `<li><span>${l.who}</span><code>${l.detail}</code></li>`)
+      .join("");
+    sec.innerHTML = `
+      <div class="site-embed-head">
+        <div>
+          <span class="eyebrow">Live Website</span>
+          <h2>Try the prototype</h2>
+        </div>
+        <a class="btn btn-solid" href="${w.url}" target="_blank" rel="noopener">Open full site <span>&#8599;</span></a>
+      </div>
+      <div class="browser-frame">
+        <div class="browser-bar"><i></i><i></i><i></i><span>${w.label || w.url}</span></div>
+        <iframe src="${w.url}" title="${project.name} website" loading="lazy"></iframe>
+      </div>
+      ${logins ? `<ul class="site-logins"><li class="site-logins-title">Demo logins</li>${logins}</ul>` : ""}`;
+    const videoWrap = document.getElementById("p-video");
+    videoWrap.parentNode.insertBefore(sec, videoWrap);
+  }
+
   const linksEl = document.getElementById("p-links");
   if (project.links && project.links.length) {
     project.links.forEach((l) => {
