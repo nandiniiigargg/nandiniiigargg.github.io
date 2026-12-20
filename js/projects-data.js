@@ -10,6 +10,7 @@ const PROJECTS = {
     role: "Venture strategy, service &amp; business design, brand identity, web app prototype",
     tags: ["Strategic Design", "Business Model", "Branding", "Web Prototype", "Team Project"],
     cover: "images/gullyandco-cover.jpg",
+    heroPhoto: { src: "images/gullyandco-team.jpg", alt: "The Gully &amp; Co. team posing in a Full On Tadka photo frame", caption: "The Gully &amp; Co. team" },
     accent: "#e0457b",
     website: {
       url: "https://gullyandco.github.io",

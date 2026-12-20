@@ -9,6 +9,17 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("p-heading").textContent = project.name;
   document.getElementById("p-tagline").textContent = project.tagline;
   document.getElementById("p-description").innerHTML = project.description;
+  if (project.heroPhoto) {
+    const desc = document.getElementById("p-description");
+    const row = document.createElement("div");
+    row.className = "project-intro";
+    desc.parentNode.insertBefore(row, desc);
+    row.appendChild(desc);
+    const fig = document.createElement("figure");
+    fig.className = "project-photo";
+    fig.innerHTML = `<img src="${project.heroPhoto.src}" alt="${project.heroPhoto.alt}" data-lightbox>${project.heroPhoto.caption ? `<figcaption>${project.heroPhoto.caption}</figcaption>` : ""}`;
+    row.appendChild(fig);
+  }
   document.getElementById("p-role").innerHTML = "<strong>Role</strong>" + project.role;
 
   const tagsEl = document.getElementById("p-tags");
