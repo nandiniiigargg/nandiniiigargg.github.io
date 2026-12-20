@@ -39,8 +39,9 @@ document.addEventListener("DOMContentLoaded", async () => {
         <div>
           <span class="eyebrow">Investor Pitch</span>
           <h2>The pitch</h2>
+          <p class="pitch-hint">Click through it the way we presented it live: use the arrows, or click the slide.</p>
         </div>
-        <a class="btn btn-outline" href="${project.pitch}" target="_blank" rel="noopener">Open in Canva <span>&#8599;</span></a>
+        <a class="btn btn-outline" href="${project.pitchLink || project.pitch}" target="_blank" rel="noopener">Open full screen <span>&#8599;</span></a>
       </div>
       <div class="drive-video-frame"><iframe src="${src}" title="${project.name} investor pitch" loading="lazy" allowfullscreen allow="fullscreen"></iframe></div>`;
     const videoWrap = document.getElementById("p-video");

@@ -552,6 +552,8 @@ section { padding: 120px 0; }
 
 /* live website embed */
 .site-embed, .pitch-embed { margin-bottom: 70px; }
+.pitch-hint { margin:8px 0 0; color:var(--ink-soft); font-size:14px; }
+.pitch-embed .drive-video-frame { background:#fdf6e6; }
 .site-embed-head { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:22px; }
 .site-embed-head h2 { font-family:'Space Grotesk',sans-serif; font-size:clamp(28px,4vw,44px); margin:6px 0 0; }
 .browser-frame { border-radius:16px; overflow:hidden; background:var(--card); border:1px solid var(--line); box-shadow:0 12px 40px rgba(0,0,0,.45); }

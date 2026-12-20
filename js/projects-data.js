@@ -2,13 +2,13 @@ const PROJECTS = {
   gullyandco: {
     order: 1,
     slug: "gullyandco",
-    category: "Strategic Design · Venture",
+    category: "Strategic Design · Team Project",
     name: "Gully & Co.",
     heading: "Strategic Design: Gully & Co.",
     tagline: "Street food is everywhere. The system behind it isn't.",
-    description: "Independent street-food vendors cook food people love, but lack the infrastructure, visibility and support to grow, while customers want that same food in a clean, well-run place. <strong>Gully &amp; Co.</strong> connects the two through a B2B2C model: we lease underused property and curate independent vendors into a managed destination, <strong>Tadka Nagri</strong>, then take the same vendor network to offices, colleges and private events through <strong>Gully Catering</strong>. Vendors keep their recipes, names and pricing; we provide the space, hygiene standards, technology and customers. I took it from problem reframing, market sizing and competitor mapping through value-proposition canvases, personas and journey maps for five stakeholders, to the brand, a 50-risk register, a five-year financial model and a working web app, which was tested with 15 consumers and 12 vendors. The live prototype is below, and every supporting document has its own button.",
+    description: "Independent street-food vendors cook food people love, but lack the infrastructure, visibility and support to grow, while customers want that same food in a clean, well-run place. <strong>Gully &amp; Co.</strong> connects the two through a B2B2C model: we lease underused property and curate independent vendors into a managed destination, <strong>Tadka Nagri</strong>, then take the same vendor network to offices, colleges and private events through <strong>Gully Catering</strong>. Vendors keep their recipes, names and pricing; we provide the space, hygiene standards, technology and customers. Built with a four-person team (Akshita Karlekar, Palak Jain, Tulika Gupta and me), we took it from problem reframing, market sizing and competitor mapping through value-proposition canvases, personas and journey maps for five stakeholders, to the brand, a 50-risk register, a five-year financial model and a working web app, which was tested with 15 consumers and 12 vendors. The investor pitch and the live prototype are below, and every supporting document has its own button.",
     role: "Venture strategy, service &amp; business design, brand identity, web app prototype",
-    tags: ["Strategic Design", "Business Model", "Branding", "Web Prototype"],
+    tags: ["Strategic Design", "Business Model", "Branding", "Web Prototype", "Team Project"],
     cover: "images/gullyandco-cover.jpg",
     accent: "#e0457b",
     website: {
@@ -20,13 +20,14 @@ const PROJECTS = {
       ]
     },
     // Canva "view" link for the investor pitch; shown embedded at the top of the page
-    pitch: "",
+    pitch: "https://www.canva.com/design/DAHb3H6AFz0/E-XHtT8rsbExoN1gbmIydg/view",
+    pitchLink: "https://canva.link/gully-and-co-pitch",
     links: [
       { label: "Visit the Website", url: "https://gullyandco.github.io" },
       { label: "Project Documentation", url: "docs/gullyandco/gully-and-co-documentation.pdf" },
       { label: "Executional Strategy", url: "docs/gullyandco/gully-and-co-executional-strategy.pdf" },
-      { label: "Investor One-Pager", url: "docs/gullyandco/gully-and-co-one-pager.pdf" },
-      { label: "Poster", url: "docs/gullyandco/gully-and-co-poster.pdf" }
+      { label: "Investor Poster", url: "docs/gullyandco/gully-and-co-investor-poster.pdf" },
+      { label: "Brand Poster", url: "docs/gullyandco/gully-and-co-brand-poster.pdf" }
     ]
   },
   sevastall: {
