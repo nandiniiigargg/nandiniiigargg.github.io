@@ -9,7 +9,7 @@ const PROJECTS = {
     description: "Independent street-food vendors cook food people love, but lack the infrastructure, visibility and support to grow, while customers want that same food in a clean, well-run place. <strong>Gully &amp; Co.</strong> connects the two through a B2B2C model: we lease underused property and curate independent vendors into a managed destination, <strong>Tadka Nagri</strong>, then take the same vendor network to offices, colleges and private events through <strong>Gully Catering</strong>. Vendors keep their recipes, names and pricing; we provide the space, hygiene standards, technology and customers. Built with a four-person team (Akshita Karlekar, Palak Jain, Tulika Gupta and me), we took it from problem reframing, market sizing and competitor mapping through value-proposition canvases, personas and journey maps for five stakeholders, to the brand, a 50-risk register, a five-year financial model and a working web app, which was tested with 15 consumers and 12 vendors. The investor pitch and the live prototype are below, and every supporting document has its own button.",
     role: "Venture strategy, service &amp; business design, brand identity, web app prototype",
     tags: ["Strategic Design", "Business Model", "Branding", "Web Prototype", "Team Project"],
-    cover: "images/gullyandco-cover.jpg",
+    cover: "images/gullyandco-cover.jpg?v=2",
     heroPhoto: { src: "images/gullyandco-team.jpg", alt: "The Gully &amp; Co. team posing in a Full On Tadka photo frame", caption: "The Gully &amp; Co. team" },
     accent: "#e0457b",
     website: {
