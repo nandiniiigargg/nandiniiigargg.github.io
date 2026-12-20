@@ -98,7 +98,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // start lights gantry
     const g = el("g", { class: "lights", transform: mode === "wide" ? `translate(${L.pts[0][0] - 14},${L.pts[0][1] + 44})` : `translate(${L.pts[0][0] + 44},${L.pts[0][1] + 4})` }, svg);
     el("rect", { x: -6, y: -6, width: 112, height: 28, rx: 6, class: "gantry" }, g);
-    lights = [0, 1, 2, 3, 4].map((i) => el("circle", { cx: 8 + i * 22, cy: 8, r: 7, class: "light" }, g));
+    // five lights, evenly spaced: 7px gap on every side and between each light
+    lights = [0, 1, 2, 3, 4].map((i) => el("circle", { cx: 8 + i * 21, cy: 8, r: 7, class: "light" }, g));
 
     // corner markers
     stepT.slice(0, 6).forEach((t) => {
@@ -151,8 +152,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const progress = () => {
     const r = track.getBoundingClientRect(), vh = window.innerHeight;
     return {
-      // the car sits roughly level with the middle of the screen as it drives
-      t: Math.min(1, Math.max(0, (vh * 0.55 - r.top) / r.height)),
+      // the car reaches the flag while the whole track is still on screen
+      t: mode === "wide"
+        ? Math.min(1, Math.max(0, (vh * 0.8 - r.top) / Math.max(200, r.height - vh * 0.12)))
+        : Math.min(1, Math.max(0, (vh * 0.6 - r.top) / Math.max(200, r.height - vh * 0.15))),
       pre: Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.45))),
     };
   };
